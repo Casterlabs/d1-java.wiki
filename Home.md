@@ -1,6 +1,6 @@
 Welcome to the d1-java wiki!
 
-## Installation (Maven)
+# Installation (Maven)
 ```xml
     <repositories>
         <repository>
@@ -20,7 +20,7 @@ Welcome to the d1-java wiki!
 ```
 
 
-## Libraries Used
+# Libraries Used
 
 - [Rson](https://github.com/Casterlabs/Rakurai/tree/main/Json) - Our own in-house JSON library.
 - [FastLoggingFramework](https://github.com/e3ndr/FastLoggingFramework) - Exactly what it says on the tin.
