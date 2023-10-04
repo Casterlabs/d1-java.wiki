@@ -16,7 +16,12 @@ System.out.println(
     d1
         .query("SELECT * FROM myTable")
         .first()
-);
+); // {"field":123123}
+System.out.println(
+    d1
+        .query("SELECT * FROM myOtherTable WHERE id = ?", "someUniqueId")
+        .first()
+); // {"id":"someUniqueId",data: 123}
 ```
 
 That prints: `{"field":123123}`.
