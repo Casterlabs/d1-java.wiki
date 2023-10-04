@@ -16,15 +16,19 @@ System.out.println(
     d1
         .query("SELECT * FROM myTable")
         .first()
-); // {"field":123123}
+);
+```
+
+That prints: `{"field":123123}`.
+
+You can also use `WHERE` and pass in parameters:
+```java
 System.out.println(
     d1
         .query("SELECT * FROM myOtherTable WHERE id = ?", "someUniqueId")
         .first()
-); // {"id":"someUniqueId",data: 123}
+);
 ```
-
-That prints: `{"field":123123}`.
 
 We can also just get the value of field directly:
 ```java
