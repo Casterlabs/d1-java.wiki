@@ -19,3 +19,12 @@ Welcome to the d1-java wiki!
     </dependencies>
 ```
 
+
+## Libraries Used
+
+- [Rson](https://github.com/Casterlabs/Rakurai/tree/main/Json) - Our own in-house JSON library.
+- [FastLoggingFramework](https://github.com/e3ndr/FastLoggingFramework) - Exactly what it says on the tin.
+- [OkHttp](https://square.github.io/okhttp/) - A http Java library.
+- [Lombok](https://projectlombok.org) - Useful code generation for Java.
+- [IntelliJ Annotations](https://www.jetbrains.com/help/idea/annotating-source-code.html) - Useful code documentation.
+
